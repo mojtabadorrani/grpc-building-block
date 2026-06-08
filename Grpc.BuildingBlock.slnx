@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Grpc.BuildingBlock/Grpc.BuildingBlock.csproj" />
+    <Project Path="src/Grpc.Contracts/Grpc.Contracts.csproj" />
+    <Project Path="src/Grpc.DemoClient/Grpc.DemoClient.csproj" />
+    <Project Path="src/Grpc.DemoServer/Grpc.DemoServer.csproj" />
+    <Project Path="src/Grpc.SharedKernel/Grpc.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Grpc.BuildingBlock.UnitTests/Grpc.BuildingBlock.UnitTests.csproj" />
+    <Project Path="tests/Grpc.IntegrationTests/Grpc.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

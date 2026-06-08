@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qsj61pO4bCU=",
+  "success": true,
+  "projectFilePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\google.protobuf\\3.31.1\\google.protobuf.3.31.1.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.aspnetcore\\2.54.0\\grpc.aspnetcore.2.54.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.aspnetcore.server\\2.54.0\\grpc.aspnetcore.server.2.54.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.aspnetcore.server.clientfactory\\2.54.0\\grpc.aspnetcore.server.clientfactory.2.54.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.core.api\\2.76.0\\grpc.core.api.2.76.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.net.client\\2.76.0\\grpc.net.client.2.76.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.net.clientfactory\\2.54.0\\grpc.net.clientfactory.2.54.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.net.common\\2.76.0\\grpc.net.common.2.76.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.tools\\2.54.0\\grpc.tools.2.54.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\' doesn't exist.",
+      "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\' doesn't exist.",
+      "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Grpc.BuildingBlock depends on Grpc.Core.Api (>= 2.72.0) but Grpc.Core.Api 2.72.0 was not found. Grpc.Core.Api 2.76.0 was resolved instead.",
+      "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "libraryId": "Grpc.Core.Api",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Grpc.BuildingBlock depends on Grpc.Net.Client (>= 2.72.0) but Grpc.Net.Client 2.72.0 was not found. Grpc.Net.Client 2.76.0 was resolved instead.",
+      "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
+      "libraryId": "Grpc.Net.Client",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

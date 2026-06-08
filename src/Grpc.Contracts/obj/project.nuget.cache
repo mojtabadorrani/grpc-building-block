@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "dgSpecHash": "5VxItEKfmPg=",
+  "success": true,
+  "projectFilePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\google.protobuf\\3.31.1\\google.protobuf.3.31.1.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.core.api\\2.76.0\\grpc.core.api.2.76.0.nupkg.sha512",
+    "C:\\Users\\MOJTABA-PC\\.nuget\\packages\\grpc.tools\\2.72.0\\grpc.tools.2.72.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "The local source 'C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\' doesn't exist.",
+      "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "Grpc.Contracts depends on Grpc.Core.Api (>= 2.72.0) but Grpc.Core.Api 2.72.0 was not found. Grpc.Core.Api 2.76.0 was resolved instead.",
+      "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj",
+      "libraryId": "Grpc.Core.Api",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

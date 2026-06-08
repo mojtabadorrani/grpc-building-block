@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option csharp_namespace = "Grpc.Contracts";
+
+package grpc.reference.v1;
+
+import "Protos/common.proto";
+
+service ReferenceDataService {
+  rpc GetById(GetByIdRequest) returns (GetReferenceDataResponse);
+  rpc GetByCode(GetByCodeRequest) returns (GetReferenceDataResponse);
+}
+
+message GetByIdRequest {
+  string id = 1;
+}
+
+message GetByCodeRequest {
+  string code = 1;
+}
+
+message ReferenceDataItem {
+  string id = 1;
+  string code = 2;
+  string name = 3;
+}
+
+message GetReferenceDataResponse {
+  bool success = 1;
+  ReferenceDataItem data = 2;
+  repeated grpc.common.v1.GrpcError errors = 3;
+  grpc.common.v1.GrpcResultMeta meta = 4;
+}

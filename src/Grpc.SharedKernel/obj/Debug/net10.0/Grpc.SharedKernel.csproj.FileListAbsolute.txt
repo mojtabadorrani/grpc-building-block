@@ -1,0 +1,15 @@
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\bin\Debug\net10.0\Grpc.SharedKernel.deps.json
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\bin\Debug\net10.0\Grpc.SharedKernel.dll
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\bin\Debug\net10.0\Grpc.SharedKernel.pdb
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.AssemblyInfoInputs.cache
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.AssemblyInfo.cs
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.csproj.CoreCompileInputs.cache
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.dll
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\refint\Grpc.SharedKernel.dll
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.pdb
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\ref\Grpc.SharedKernel.dll
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\bin\Debug\net10.0\Grpc.Contracts.dll
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\bin\Debug\net10.0\Grpc.Contracts.pdb
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.SharedKernel.csproj.AssemblyReference.cache
+E:\MyGitRepository\grpc-building-block\src\Grpc.SharedKernel\obj\Debug\net10.0\Grpc.Sha.7AF95A1F.Up2Date

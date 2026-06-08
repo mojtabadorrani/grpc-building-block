@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option csharp_namespace = "Grpc.Contracts";
+
+package grpc.common.v1;
+
+message GrpcError {
+  string code = 1;
+  string message = 2;
+  string target = 3;
+}
+
+message GrpcResultMeta {
+  string correlation_id = 1;
+  string trace_id = 2;
+}

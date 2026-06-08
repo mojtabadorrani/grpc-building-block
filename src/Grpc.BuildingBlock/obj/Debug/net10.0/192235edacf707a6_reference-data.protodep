@@ -1,0 +1,2 @@
+obj\Debug\net10.0/Reference-dataGrpc.cs \
+obj\Debug\net10.0/ReferenceData.cs: ../Grpc.Contracts/Protos/reference-data.proto
