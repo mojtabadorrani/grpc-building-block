@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Grpc.DemoClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19d2ce848d28b32d3767c9c1d9766fe8b7e761ab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+649681edd44895ab3edf4b4b27f7bf1c31939968")]
 [assembly: System.Reflection.AssemblyProductAttribute("Grpc.DemoClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Grpc.DemoClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

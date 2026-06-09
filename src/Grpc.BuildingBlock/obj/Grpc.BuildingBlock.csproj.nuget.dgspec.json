@@ -60,23 +60,11 @@
               "target": "Package",
               "version": "[2.72.0, )"
             },
-            "Microsoft.Extensions.Configuration.Abstractions": {
-              "target": "Package",
-              "version": "[10.0.0, )"
-            },
-            "Microsoft.Extensions.Configuration.Binder": {
-              "target": "Package",
-              "version": "[10.0.0, )"
-            },
             "Microsoft.Extensions.DependencyInjection.Abstractions": {
               "target": "Package",
               "version": "[10.0.0, )"
             },
             "Microsoft.Extensions.Options": {
-              "target": "Package",
-              "version": "[10.0.0, )"
-            },
-            "Microsoft.Extensions.Options.ConfigurationExtensions": {
               "target": "Package",
               "version": "[10.0.0, )"
             }
