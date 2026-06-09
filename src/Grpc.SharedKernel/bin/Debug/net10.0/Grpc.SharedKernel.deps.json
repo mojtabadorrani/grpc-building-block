@@ -8,7 +8,7 @@
     ".NETCoreApp,Version=v10.0": {
       "Grpc.SharedKernel/1.0.0": {
         "dependencies": {
-          "Grpc.Contracts": "1.0.0"
+          "Grpc.Contracts.Reference": "1.0.0.0"
         },
         "runtime": {
           "Grpc.SharedKernel.dll": {}
@@ -30,11 +30,7 @@
           }
         }
       },
-      "Grpc.Contracts/1.0.0": {
-        "dependencies": {
-          "Google.Protobuf": "3.31.1",
-          "Grpc.Core.Api": "2.76.0"
-        },
+      "Grpc.Contracts.Reference/1.0.0.0": {
         "runtime": {
           "Grpc.Contracts.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -64,8 +60,8 @@
       "path": "grpc.core.api/2.76.0",
       "hashPath": "grpc.core.api.2.76.0.nupkg.sha512"
     },
-    "Grpc.Contracts/1.0.0": {
-      "type": "project",
+    "Grpc.Contracts.Reference/1.0.0.0": {
+      "type": "reference",
       "serviceable": false,
       "sha512": ""
     }
