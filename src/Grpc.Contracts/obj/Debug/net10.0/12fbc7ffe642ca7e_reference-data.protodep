@@ -1,3 +1,0 @@
-obj\Debug\net10.0\Protos/Reference-dataGrpc.cs \
-obj\Debug\net10.0\Protos/ReferenceData.cs: Protos/common.proto\
- Protos/reference-data.proto
