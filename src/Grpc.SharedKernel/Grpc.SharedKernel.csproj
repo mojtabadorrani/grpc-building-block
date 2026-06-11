@@ -7,17 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Helpers\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\Grpc.Contracts\Grpc.Contracts.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Reference Include="Grpc.Contracts">
-      <HintPath>..\Grpc.DemoServer\bin\Debug\net10.0\Grpc.Contracts.dll</HintPath>
-    </Reference>
   </ItemGroup>
 
 </Project>

@@ -1,24 +1,19 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
-  <ItemGroup>
-    <PackageReference Include="Grpc.AspNetCore" Version="2.54.0" />
-  </ItemGroup>
-  
-  <ItemGroup>
-    <ProjectReference Include="..\Grpc.BuildingBlock\Grpc.BuildingBlock.csproj" />
-    <ProjectReference Include="..\Grpc.SharedKernel\Grpc.SharedKernel.csproj" />
-  </ItemGroup>
-  
-  <ItemGroup>
-    <Reference Include="Grpc.Contracts">
-      <HintPath>bin\Debug\net10.0\Grpc.Contracts.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Grpc.AspNetCore" Version="2.54.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Grpc.Contracts\Grpc.Contracts.csproj" />
+    <ProjectReference Include="..\Grpc.BuildingBlock\Grpc.BuildingBlock.csproj" />
+    <ProjectReference Include="..\Grpc.SharedKernel\Grpc.SharedKernel.csproj" />
+  </ItemGroup>
 
 </Project>

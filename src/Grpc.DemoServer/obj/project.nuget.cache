@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "t5JtvGzlyQM=",
+  "dgSpecHash": "ie9rEjX06S4=",
   "success": true,
   "projectFilePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
   "expectedPackageFiles": [
@@ -36,7 +36,7 @@
     {
       "code": "NU1603",
       "level": "Warning",
-      "message": "Grpc.BuildingBlock depends on Grpc.Core.Api (>= 2.72.0) but Grpc.Core.Api 2.72.0 was not found. Grpc.Core.Api 2.76.0 was resolved instead.",
+      "message": "Grpc.Contracts depends on Grpc.Core.Api (>= 2.72.0) but Grpc.Core.Api 2.72.0 was not found. Grpc.Core.Api 2.76.0 was resolved instead.",
       "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",
       "warningLevel": 1,
       "filePath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.DemoServer\\Grpc.DemoServer.csproj",

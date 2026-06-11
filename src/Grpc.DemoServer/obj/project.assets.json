@@ -449,6 +449,7 @@
     "net10.0": [
       "Grpc.AspNetCore >= 2.54.0",
       "Grpc.BuildingBlock >= 1.0.0",
+      "Grpc.Contracts >= 1.0.0",
       "Grpc.SharedKernel >= 1.0.0"
     ]
   },
@@ -480,6 +481,9 @@
           "projectReferences": {
             "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.BuildingBlock\\Grpc.BuildingBlock.csproj": {
               "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.BuildingBlock\\Grpc.BuildingBlock.csproj"
+            },
+            "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj": {
+              "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.Contracts\\Grpc.Contracts.csproj"
             },
             "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.SharedKernel\\Grpc.SharedKernel.csproj": {
               "projectPath": "E:\\MyGitRepository\\grpc-building-block\\src\\Grpc.SharedKernel\\Grpc.SharedKernel.csproj"
@@ -527,7 +531,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.108/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.109/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -962,7 +966,7 @@
       "code": "NU1603",
       "level": "Warning",
       "warningLevel": 1,
-      "message": "Grpc.BuildingBlock depends on Grpc.Core.Api (>= 2.72.0) but Grpc.Core.Api 2.72.0 was not found. Grpc.Core.Api 2.76.0 was resolved instead.",
+      "message": "Grpc.Contracts depends on Grpc.Core.Api (>= 2.72.0) but Grpc.Core.Api 2.72.0 was not found. Grpc.Core.Api 2.76.0 was resolved instead.",
       "libraryId": "Grpc.Core.Api",
       "targetGraphs": [
         "net10.0"
