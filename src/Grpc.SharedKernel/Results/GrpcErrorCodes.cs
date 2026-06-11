@@ -8,7 +8,10 @@ public static class GrpcErrorCodes
 
     public const string Unauthorized = "UNAUTHORIZED";
 
+    public const string BusinessError = "BUSINESS_ERROR";
+    
     public const string Forbidden = "FORBIDDEN";
 
     public const string InternalError = "INTERNAL_ERROR";
 }
+

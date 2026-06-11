@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Grpc.BuildingBlock")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c68a65c5adae3d6870f006ab9a6a0f8ca2c2b9d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2aebe04e23b42f3e32a2c99fa1f648e9204b380c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Grpc.BuildingBlock")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Grpc.BuildingBlock")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

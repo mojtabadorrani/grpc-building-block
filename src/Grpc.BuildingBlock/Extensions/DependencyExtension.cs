@@ -1,5 +1,7 @@
+using Grpc.BuildingBlock.Abstractions;
 using Grpc.BuildingBlock.Interceptors;
 using Grpc.BuildingBlock.Options;
+using Grpc.BuildingBlock.Results;
 using Grpc.Contracts;
 using Grpc.Net.Client;
 using Microsoft.Extensions.Configuration;
@@ -22,7 +24,8 @@ public static class DependencyExtension
             .ValidateOnStart();
 
         services.AddSingleton<GrpcExceptionHandlingInterceptor>();
-
+        services.AddSingleton<IGrpcResponseFactory, GrpcResponseFactory>();
+        
         services.AddSingleton(sp =>
         {
             var options = configuration
